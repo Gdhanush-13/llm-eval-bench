@@ -1,8 +1,8 @@
 """Prompt version registry endpoints."""
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
-from typing import Optional
-import uuid, datetime
+import uuid
+import datetime
 
 router = APIRouter()
 _store: dict[str, list[dict]] = {}  # prompt_name -> [versions]
